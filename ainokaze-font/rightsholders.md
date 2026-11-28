@@ -7,5 +7,7 @@ main.png | https://r113.sakura.ne.jp/p/hasshahyo/ainokaze/index.html
 <br>
 ファイル名の頭が*1から始まるもの | [YouTube](https://www.youtube.com/@1400yoshi) ( [Twitter](https://x.com/rk113) )
 ファイル名の頭がrk113から始まるもの | [Twitter](https://x.com/rk113) ( [YouTube](https://www.youtube.com/@1400yoshi) )
+ファイル名の頭がtsurugi_7から始まるもの | [Twitter](https://x.com/tsurugi_7) ( [Instagram](https://www.instagram.com/tsurugi_koshitetsu) )
+ファイル名の頭がHhOhiroから始まるもの | [Twitter](https://x.com/HhOhiro) ( [YouTube](https://www.youtube.com/@HirochanWorld) )
 ## 注釈
 *1 XUf8qv_DEPM、q7rwpvGPqVA、_JYr5FOJVO0

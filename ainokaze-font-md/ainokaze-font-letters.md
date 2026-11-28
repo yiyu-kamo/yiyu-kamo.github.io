@@ -254,8 +254,7 @@ This train stops at Hayahoshi, Etchu-Yatsuo, Inotani, Hidafurukawa, Takayama, Ge
 　・「遅れ約３分」
 　・「遅れ約４分」（英語のみな）
 ・列車通過高岡駅「←まもなく列車が通過します」「まもなく列車が通過します→」
-※行先など「試運転」は提供*1
-※行先など「小松」は提供*2
+※行先など「試運転」は提供
+※行先など「小松」は提供*1
 ```
-*1 [Twitter つるぎ𝕏 @tsurugi_7 あいの風線内で試運転……あるの？(富山駅)](https://x.com/tsurugi_7/status/1761184259560349874)
-*2 提供元不明
+*1 提供元不明

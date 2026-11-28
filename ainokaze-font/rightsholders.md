@@ -6,8 +6,11 @@ ainokaze-font/materialsに入っている画像・映像の中で、他の方が
 main.png | https://r113.sakura.ne.jp/p/hasshahyo/ainokaze/index.html
 <br>
 ファイル名の頭が*1から始まるもの | [YouTube](https://www.youtube.com/@1400yoshi) ( [Twitter](https://x.com/rk113) )
+<br>
 ファイル名の頭がrk113から始まるもの | [Twitter](https://x.com/rk113) ( [YouTube](https://www.youtube.com/@1400yoshi) )
+<br>
 ファイル名の頭がtsurugi_7から始まるもの | [Twitter](https://x.com/tsurugi_7) ( [Instagram](https://www.instagram.com/tsurugi_koshitetsu) )
+<br>
 ファイル名の頭がHhOhiroから始まるもの | [Twitter](https://x.com/HhOhiro) ( [YouTube](https://www.youtube.com/@HirochanWorld) )
 ## 注釈
 *1 XUf8qv_DEPM、q7rwpvGPqVA、_JYr5FOJVO0
